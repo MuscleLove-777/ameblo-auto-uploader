@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-02T11:20:03.548267+00:00",
+  "checked_at": "2026-12-03T15:19:13.106725+00:00",
   "repository": "MuscleLove-777/ameblo-auto-uploader",
   "repairs": [],
   "publishers": [
@@ -7,7 +7,8 @@
       "workflow": "ameblo-post.yml",
       "issues": [
         "workflow_disabled_requires_review",
-        "publisher_failed"
+        "publisher_failed",
+        "publisher_stale_48h"
       ],
       "observed_state": "disabled_manually",
       "latest_run": {
